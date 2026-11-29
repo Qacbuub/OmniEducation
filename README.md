@@ -14,7 +14,7 @@ Each institution is an isolated tenant with its own branding, academic structure
 | | |
 |---|---|
 | **Live application** | **https://188-166-29-90.sslip.io** (Ubuntu 24.04 VPS on DigitalOcean, HTTPS by Let's Encrypt) |
-| **Demo video** | https://youtu.be/xhVT-a8jobI |
+| **Demo video** | https://youtu.be/wWmZ-4gQVr4 |
 | **API documentation** | https://188-166-29-90.sslip.io/api/docs/ (Swagger / OpenAPI) |
 | **Sign in** | Any account from [Demo accounts](#demo-accounts) below, password `Demo@1234` |
 
@@ -22,11 +22,9 @@ The server was set up with [`deploy/server-setup.sh`](deploy/server-setup.sh): D
 HTTPS certificate, and the same three containers (PostgreSQL, Django/Gunicorn, Nginx/React). Emails
 (invitations, password resets) are sent through Gmail SMTP.
 
-> **Update after the video was recorded:** in the video, email on the live server was not working yet, because
-> DigitalOcean blocks outgoing email ports on new accounts and my unblock request was still waiting. DigitalOcean
-> removed the block on 27 November 2026, and real emails (staff and parent invitations, password resets) are now
-> sent from the live server through Gmail. While email was blocked, the system showed each invitation link on
-> screen with a Copy button instead, so no feature depended on email.
+> **Email:** DigitalOcean blocks outgoing email ports on new accounts. They removed the block on 27 November
+> 2026 at my request, and the live server now sends real Gmail emails (invitations, password resets). If email
+> is ever unavailable, the system shows each invitation link on screen with a Copy button instead.
 
 ## Quick start
 
