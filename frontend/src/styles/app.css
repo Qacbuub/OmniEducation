@@ -450,3 +450,6 @@ html, body { overflow-x: clip; max-width: 100%; }
   .row-btn { padding: 0 8px; }
   .row-btn__text { display: none; }
 }
+
+/* Edge adds its own show-password eye; the form already has one, so hide the browser's */
+input::-ms-reveal, input::-ms-clear { display: none; }
